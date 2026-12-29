@@ -1,0 +1,1 @@
+This repository was cloned from [my JS scripts repo](https://github.com/Luke-S0/JavaScript-Scripts) as the code was first created on that repo. You can view the commits for this project from the old repo [here](https://github.com/Luke-S0/JavaScript-Scripts/compare/81716963f084bfa7f0626d3bd0960bc31491febf..760efca843bb88f1019c0d217b97cbdf88dfc6cf).
