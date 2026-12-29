@@ -27,3 +27,21 @@ html {
         border-bottom: none;
     }
 }
+
+#navbar-mobile {
+    display: block;
+}
+
+#navbar-desktop {
+    display: none;
+}
+
+@media screen and (min-width:960px) {
+    #navbar-mobile {
+        display: none;
+    }
+
+    #navbar-desktop {
+        display: block;
+    }
+}
