@@ -16,3 +16,13 @@ body {
     border-radius: 12px;
     margin-bottom: 12px;
 }
+
+html {
+    height: 100%;
+}
+
+.markdown-body {
+    h1,h2,h3,h4,h5,h6 {
+        border-bottom: none;
+    }
+}
