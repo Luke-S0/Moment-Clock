@@ -18,6 +18,32 @@ body {
     margin-bottom: 12px;
 }
 
+.mobile-button {
+    border: 2px solid #48638094;
+    border-radius: 12px;
+    background-color: #48638094;
+    color: #eee;
+    padding: 12px;
+    display: inline-block;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    width:100%;
+    text-align:left
+}
+
+.menu-button {
+    border: 2px solid #3f385a94;
+    border-radius: 12px;
+    background-color: #3f385a94;
+    color: #eee;
+    padding: 12px;
+    display: inline-block;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    width:100%
+    text-align:left
+}
+
 html {
     height: 100%;
 }
