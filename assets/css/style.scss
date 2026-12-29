@@ -3,6 +3,10 @@
 
 @import "{{ site.theme }}";
 
+body {
+    background-color: #222;
+    color: #eee;
+}
 .button {
     background-color: rgb(51, 90, 119);
     border: 2px solid rgb(50, 95, 147);
