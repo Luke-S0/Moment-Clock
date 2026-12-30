@@ -34,6 +34,7 @@ function endStopwatch() {
     clearInterval(stopwatchInterval)
     totalTimeElapsed = timeElapsed = 0
     paused = false
+    stopwatchSeconds.textContent = 0
 }
 
 
@@ -49,9 +50,9 @@ startStopBtn.addEventListener("click", () => {
 
 pauseResumeBtn.addEventListener("click", () => {
     if (!paused) {
-        resumeStopwatch()
+        pauseStopwatch()
     }
     else {
-        pauseStopwatch()
+        resumeStopwatch()
     }
 })
