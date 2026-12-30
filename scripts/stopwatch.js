@@ -2,6 +2,7 @@ let totalTimeElapsed = 0
 let timeElapsed = 0
 let paused = false
 let isStopwatchRunning = false
+let lapsNumber = 0
 
 const stopwatchHours = document.getElementById("hours-stopwatch")
 const stopwatchMins = document.getElementById("mins-stopwatch")
@@ -10,6 +11,8 @@ const stopwatchSeconds = document.getElementById("seconds-stopwatch")
 const startStopBtn = document.getElementById("start-stop")
 const pauseResumeBtn = document.getElementById("pause-resume")
 const lapBtn = document.getElementById("add-lap")
+
+const lapsContainer = document.getElementById("lapsContainer")
 
 function formatTime(elapsed) {
     let timeElapsedSeconds = Math.floor(timeElapsed / 1000)
@@ -66,8 +69,11 @@ function endStopwatch() {
 }
 
 function createLap() {
+    lapsNumber ++
     let lapTime = formatTime(timeElapsed)
-    console.log(lapTime)
+    let lapElement = document.createElement("p")
+    lapElement.textContent = `Lap ${lapsNumber} - ${lapTime.hours}:${lapTime.mins}:${lapTime.secs}`
+    lapsContainer.appendChild()
 }
 
 
