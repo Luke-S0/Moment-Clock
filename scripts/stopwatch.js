@@ -14,7 +14,15 @@ function updateStopwatch() {
     dateAtStart = Date.now()
     stopwatchInterval = setInterval(() => {
         timeElapsed=Date.now() - dateAtStart + totalTimeElapsed
-        stopwatchSeconds.textContent = timeElapsed
+        timeElapsedSeconds = Math.floor(timeElapsed / 1000)
+        timeElapsedMinutes = timeElapsedSeconds % 60
+        timeElapsedHours = timeElapsedHours % 60
+
+        timeElapsedMinutes -= (timeElapsedHours * 60)
+        timeElapsedSeconds -= (timeElapsedMinutes * 60)
+        stopwatchHours.textContent = timeElapsedHours
+        stopwatchMins.textContent = timeElapsedMinutes
+        stopwatchSeconds.textContent = timeElapsedSeconds
     }, 1000)
 }
 
