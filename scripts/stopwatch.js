@@ -9,20 +9,33 @@ const stopwatchSeconds = document.getElementById("seconds-stopwatch")
 
 const startStopBtn = document.getElementById("start-stop")
 const pauseResumeBtn = document.getElementById("pause-resume")
+const lapBtn = document.getElementById("add-lap")
+
+function formatTime(elapsed) {
+    let timeElapsedSeconds = Math.floor(timeElapsed / 1000)
+    let timeElapsedMinutes = Math.floor(timeElapsedSeconds / 60)
+    let timeElapsedHours = Math.floor(timeElapsedSeconds / 3600)
+
+    timeElapsedMinutes -= (timeElapsedHours * 60)
+    timeElapsedSeconds -= (timeElapsedMinutes * 60)
+
+    return {
+        hours: timeElapsedHours,
+        mins: timeElapsedMinutes,
+        secs: timeElapsedSeconds
+    }
+}
 
 function updateStopwatch() {
     dateAtStart = Date.now()
     stopwatchInterval = setInterval(() => {
         timeElapsed=Date.now() - dateAtStart + totalTimeElapsed
-        let timeElapsedSeconds = Math.floor(timeElapsed / 1000)
-        let timeElapsedMinutes = Math.floor(timeElapsedSeconds / 60)
-        let timeElapsedHours = Math.floor(timeElapsedSeconds / 3600)
 
-        timeElapsedMinutes -= (timeElapsedHours * 60)
-        timeElapsedSeconds -= (timeElapsedMinutes * 60)
-        stopwatchHours.textContent = String(timeElapsedHours).padStart(2,"0")
-        stopwatchMins.textContent = String(timeElapsedMinutes).padStart(2,"0")
-        stopwatchSeconds.textContent = String(timeElapsedSeconds).padStart(2,"0")
+        let formattedTimeElapsed = formatTime(timeElapsed)
+        
+        stopwatchHours.textContent = String(formattedTimeElapsed.hours).padStart(2,"0")
+        stopwatchMins.textContent = String(formattedTimeElapsed.mins).padStart(2,"0")
+        stopwatchSeconds.textContent = String(formattedTimeElapsed.secs).padStart(2,"0")
     }, 1000)
 }
 
@@ -52,6 +65,10 @@ function endStopwatch() {
     startStopBtn.textContent = "Start"
 }
 
+function createLap() {
+    let lapTime = formatTime(timeElapsed)
+    console.log(lapTime)
+}
 
 
 startStopBtn.addEventListener("click", () => {
@@ -72,4 +89,8 @@ pauseResumeBtn.addEventListener("click", () => {
     else {
         resumeStopwatch()
     }
+})
+
+lapBtn.addEventListener("click", () => {
+    createLap()
 })
