@@ -23,9 +23,9 @@ function formatTime(elapsed) {
     timeElapsedSeconds -= (timeElapsedMinutes * 60)
 
     return {
-        hours: timeElapsedHours,
-        mins: timeElapsedMinutes,
-        secs: timeElapsedSeconds
+        hours: String(timeElapsedHours).padStart(2,"0"),
+        mins: String(timeElapsedMinutes).padStart(2,"0"),
+        secs: String(timeElapsedSeconds).padStart(2,"0")
     }
 }
 
@@ -36,9 +36,9 @@ function updateStopwatch() {
 
         let formattedTimeElapsed = formatTime(timeElapsed)
         
-        stopwatchHours.textContent = String(formattedTimeElapsed.hours).padStart(2,"0")
-        stopwatchMins.textContent = String(formattedTimeElapsed.mins).padStart(2,"0")
-        stopwatchSeconds.textContent = String(formattedTimeElapsed.secs).padStart(2,"0")
+        stopwatchHours.textContent = formattedTimeElapsed.hours
+        stopwatchMins.textContent = formattedTimeElapsed.mins
+        stopwatchSeconds.textContent = formattedTimeElapsed.secs
     }, 1000)
 }
 
@@ -60,13 +60,18 @@ function resumeStopwatch() {
 }
 
 function endStopwatch() {
+    // END STOPWATCH
     clearInterval(stopwatchInterval)
+    // RESET STOPWATCH VARIABLES
     totalTimeElapsed = timeElapsed = 0
     paused = false
+    lapsNumber = 0
     isStopwatchRunning = false
+    // RESET BUTTONS AND ELEMENTS
     stopwatchHours.textContent = stopwatchMins.textContent = stopwatchSeconds.textContent = "00"
     pauseResumeBtn.hidden = true
     startStopBtn.textContent = "Start"
+    lapsContainer.innerHTML = ""
 }
 
 function createLap() {
