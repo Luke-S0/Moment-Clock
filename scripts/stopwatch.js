@@ -20,9 +20,9 @@ function updateStopwatch() {
 
         timeElapsedMinutes -= (timeElapsedHours * 60)
         timeElapsedSeconds -= (timeElapsedMinutes * 60)
-        stopwatchHours.textContent = timeElapsedHours
-        stopwatchMins.textContent = timeElapsedMinutes
-        stopwatchSeconds.textContent = timeElapsedSeconds
+        stopwatchHours.textContent = String(timeElapsedHours).padStart(2,"0")
+        stopwatchMins.textContent = String(timeElapsedMinutes).padStart(2,"0")
+        stopwatchSeconds.textContent = String(timeElapsedSeconds).padStart(2,"0")
     }, 1000)
 }
 

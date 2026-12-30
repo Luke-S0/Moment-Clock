@@ -5,9 +5,9 @@ const dateElement = document.getElementById("date")
 
 function updateDateAndTime() {
     const dateNow = new Date();
-    hoursElement.textContent = dateNow.getHours()
-    minsElement.textContent = dateNow.getMinutes()
-    secondsElement.textContent = dateNow.getSeconds()
+    hoursElement.textContent = String(dateNow.getHours()).padStart(2,"0")
+    minsElement.textContent = String(dateNow.getMinutes()).padStart(2,"0")
+    secondsElement.textContent = String(dateNow.getSeconds()).padStart(2,"0")
 
     dateElement.textContent = dateNow.toLocaleDateString()
 }
