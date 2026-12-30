@@ -1,11 +1,51 @@
 ---
-layout: default
+layout: clockui
+title: Clock
 ---
-<div style="background-color:#73160aaa;border: 2px solid 73160add;border-radius:12px;padding:12px">
-    <h2>⚠️ Warning</h2>
-    <p>This is a work in progress and may not work as intended.</p>
-    <a class="button" href="clockApp.html">Continue &rarr;</a>
-    <a class="button" href="/">&nwarr; Return to Luke-S0</a>
-</div>
 
-<p>Copyright (C) Luke-S0 2026</p>
+<body>
+    <h2 id="clock">🕒 Clock</h2>
+    <div id="dateTimeDisplay">
+        <p id="time">
+            <span id="hours"></span>
+            :
+            <span id="mins"></span>
+            :
+            <span id="seconds"></span>
+        </p>
+        <p id="date"></p>
+    </div>
+    <h2 id="world-clock">🌍 World Clock</h2>
+    <div id="worldClockDisplay">
+        <select id="utcOffsets">
+            <option value="" selected>Select a time zone</option>
+            <option value="-06:00">-06:00 (Central Time, USA, Canada, Mexico)</option>
+            <option value="-05:00">-05:00 (Eastern Time, USA, Canada)</option>
+            <option value="-04:00">-04:00 (South America (West))</option>
+            <option value="-03:30">-03:30 (Newfoundland Time)</option>
+            <option value="-03:00">-03:00 (Argentina and Brazil Time)</option>
+            <option value="-02:00">-02:00 (Mid-Atlantic Time)</option>
+            <option value="-01:00">-01:00 (Azores and Cape Verde Time)</option>
+            <option value="+00:00">+00:00 (Greenwich Mean Time)</option>
+            <option value="+01:00">+01:00 (British Summer Time, Central European Time, West Africa Time)</option>
+            <option value="+02:00">+02:00 (Eastern European Time, Central Africa Time)</option>
+            <option value="+03:00">+03:00 (Moscow Time, Arabia Standard Time, East Africa Time)</option>
+            <option value="+03:30">+03:30 (Iran Standard Time)</option>
+            <option value="+04:00">+04:00 (Gulf Standard Time)</option>
+            <option value="+04:30">+04:30 (Afghanistan Standard Time)</option>
+            <option value="+05:00">+05:00 (Pakistan Standard Time, West Asia Time)</option>
+            <option value="+05:30">+05:30 (India and Sri Lanka Time)</option>
+            <option value="+05:45">+05:45 (Nepal Time)</option>
+            <option value="+06:00">+06:00 (Bangladesh, Central Asia Time)</option>
+            <option value="+06:30">+06:30 (Myanmar and Cocos Time)</option>
+            <option value="+07:00">+07:00 (Indonesia, Thailand, Vietnam Time)</option>
+            <option value="+08:00">+08:00 (China and Singapore Standard Time)</option>
+            <option value="+08:45">+08:45 (Australian Central Western Time)</option>
+            <option value="+09:00">+09:00 (Japan and Korea Standard Time)</option>
+            <option value="+09:30">+09:30 (Australian Central Time)</option>
+        </select>
+        <h3 id="otherTimeZoneTimeContainer"></h3>
+    </div>
+</body>
+<script src="scripts/clockApp.js" defer></script>
+<script src="scripts/worldClock.js" defer></script>
