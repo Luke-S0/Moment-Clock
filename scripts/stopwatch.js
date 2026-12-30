@@ -1,19 +1,20 @@
+let totalTimeElapsed = 0
+let timeElapsed = 0
+let paused = false
+function updateStopwatch() {
+    dateAtStart = Date.now()
+    stopwatchInterval = setInterval(() => {
+        timeElapsed=Date.now() - dateAtStart + totalTimeElapsed
+        console.log(timeElapsed)
+    }, 1000)
+}
 
-isStopwatchRunning = false
-elapsed = 0
+function pauseStopwatch() {
+    totalTimeElapsed = timeElapsed
+    clearInterval(stopwatchInterval)
+}
 
-function startStopwatch() {
-    isStopwatchRunning = true
+function resumeStopwatch() {
     updateStopwatch()
 }
-
-function updateStopwatch() {
-    timeAtStart = Date.now()
-    setInterval(() => {
-        diff = Date.now() - timeAtStart
-        elapsed = diff
-        console.log(elapsed)
-    }, 1000);
-}
-
-startStopwatch()
+updateStopwatch()
