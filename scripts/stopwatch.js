@@ -1,11 +1,20 @@
 let totalTimeElapsed = 0
 let timeElapsed = 0
 let paused = false
+let isStopwatchRunning = false
+
+const stopwatchHours = document.getElementById("hours-stopwatch")
+const stopwatchMins = document.getElementById("minutes-stopwatch")
+const stopwatchSeconds = document.getElementById("seconds-stopwatch")
+
+const startStopBtn = document.getElementById("start-stop")
+const pauseResumeBtn = document.getElementById("pause-resume")
+
 function updateStopwatch() {
     dateAtStart = Date.now()
     stopwatchInterval = setInterval(() => {
         timeElapsed=Date.now() - dateAtStart + totalTimeElapsed
-        console.log(timeElapsed)
+        stopwatchSeconds.textContent = timeElapsed
     }, 1000)
 }
 
@@ -15,6 +24,9 @@ function pauseStopwatch() {
 }
 
 function resumeStopwatch() {
+    if (!isStopwatchRunning) {
+        isStopwatchRunning = true
+    }
     updateStopwatch()
 }
 
@@ -23,4 +35,23 @@ function endStopwatch() {
     totalTimeElapsed = timeElapsed = 0
     paused = false
 }
-updateStopwatch()
+
+
+
+startStopBtn.addEventListener("click", () => {
+    if (!isStopwatchRunning) {
+        resumeStopwatch()
+    }
+    else {
+        endStopwatch()
+    }
+})
+
+pauseResumeBtn.addEventListener("click", () => {
+    if (!paused) {
+        resumeStopwatch()
+    }
+    else {
+        pauseStopwatch()
+    }
+})
