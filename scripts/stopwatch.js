@@ -52,6 +52,7 @@ function pauseStopwatch() {
 
 function resumeStopwatch() {
     pauseResumeBtn.textContent = "Pause"
+    paused = false
     if (!isStopwatchRunning) {
         isStopwatchRunning = true
     }
