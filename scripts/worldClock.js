@@ -12,4 +12,3 @@ function updateWorldClockDateAndTime() {
 utcOffsetsDropdown.addEventListener("change", () => {
     setInterval(updateWorldClockDateAndTime, 1000)
 })
-

@@ -18,7 +18,7 @@ title: Clock App
     <h2 id="world-clock">⏱️ World Clock</h2>
     <div id="worldClockDisplay">
         <select id="utcOffsets">
-            <option value="+00:00">+00:00 (Greenwich Mean Time)</option>
+            <option value="+00:00" selected>+00:00 (Greenwich Mean Time)</option>
             <option value="+01:00">+01:00 (British Summer Time, Central European Time, West Africa Time)</option>
             <option value="+02:00">+02:00 (Eastern European Time, Central Africa Time)</option>
             <option value="+03:00">+03:00 (Moscow Time, Arabia Standard Time, East Africa Time)</option>
@@ -32,24 +32,6 @@ title: Clock App
         </select>
         <h3 id="otherTimeZoneTimeContainer"></h3>
     </div>
-    <h2 id="stopwatch">⏱️ Stopwatch</h2>
-    <div id="stopwatchDisplay">
-        <p id="stopwatchTime">
-            <span id="hours-stopwatch">00</span>
-            :
-            <span id="mins-stopwatch">00</span>
-            :
-            <span id="seconds-stopwatch">00</span>
-        </p>
-        <button id="start-stop" class="button">Start</button>
-        <button id="pause-resume" class="button" hidden>Pause stopwatch</button>
-        <button id="add-lap" class="button" hidden>Lap</button>
-        <div id="lapsContainer">
-
-        </div>
-    </div>
-    <h2 id="information">ℹ️ Information</h2>
 </body>
 <script src="scripts/clockApp.js" defer></script>
-<script src="scripts/stopwatch.js" defer></script>
 <script src="scripts/worldClock.js" defer></script>

@@ -1,0 +1,24 @@
+---
+layout: clockui
+title: Clock App
+---
+
+<body>
+    <h2 id="stopwatch">⏱️ Stopwatch</h2>
+    <div id="stopwatchDisplay">
+        <p id="stopwatchTime">
+            <span id="hours-stopwatch">00</span>
+            :
+            <span id="mins-stopwatch">00</span>
+            :
+            <span id="seconds-stopwatch">00</span>
+        </p>
+        <button id="start-stop" class="button">Start</button>
+        <button id="pause-resume" class="button" hidden>Pause stopwatch</button>
+        <button id="add-lap" class="button" hidden>Lap</button>
+        <div id="lapsContainer">
+
+        </div>
+    </div>
+</body>
+<script src="scripts/stopwatch.js" defer></script>
