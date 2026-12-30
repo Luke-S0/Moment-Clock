@@ -10,7 +10,7 @@ function updateDateAndTime() {
     })
 }
 
-chooseTimeZoneBtn.addEventListener("DOMContentLoaded", () => {
+chooseTimeZoneBtn.addEventListener("click", () => {
     setInterval(updateDateAndTime, 1000)
 })
 
