@@ -27,12 +27,15 @@ function updateStopwatch() {
 }
 
 function pauseStopwatch() {
+    pauseResumeBtn.textContent = "Resume"
+    /* stopwatch logic */
     totalTimeElapsed = timeElapsed
     paused = true
     clearInterval(stopwatchInterval)
 }
 
 function resumeStopwatch() {
+    pauseResumeBtn.textContent = "Pause"
     if (!isStopwatchRunning) {
         isStopwatchRunning = true
     }
@@ -44,13 +47,16 @@ function endStopwatch() {
     totalTimeElapsed = timeElapsed = 0
     paused = false
     isStopwatchRunning = false
-    stopwatchSeconds.textContent = 0
+    stopwatchHours.textContent = stopwatchMins.textContent = stopwatchSeconds.textContent = 0
+    pauseResumeBtn.hidden = true
+    startStopBtn.textContent = "Start"
 }
 
 
 
 startStopBtn.addEventListener("click", () => {
     if (!isStopwatchRunning) {
+        startStopBtn.textContent = "Stop"
         resumeStopwatch()
     }
     else {
