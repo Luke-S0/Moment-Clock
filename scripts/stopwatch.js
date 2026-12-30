@@ -17,4 +17,10 @@ function pauseStopwatch() {
 function resumeStopwatch() {
     updateStopwatch()
 }
+
+function endStopwatch() {
+    clearInterval(stopwatchInterval)
+    totalTimeElapsed = timeElapsed = 0
+    paused = false
+}
 updateStopwatch()
