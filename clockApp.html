@@ -14,7 +14,7 @@ title: Clock App
             margin-bottom: 20px;
         }
 
-        #time {
+        #time, #stopwatch {
             font-family: sans-serif;
             font-size: 55px;
             font-weight:600;
@@ -40,5 +40,18 @@ title: Clock App
             <span id="seconds">ss</span>
         </p>
         <p id="date">date</p>
+    </div>
+    <h2 id="stopwatch">⏱️ Stopwatch</h2>
+    <div id="stopwatchDisplay">
+        <p id="stopwatchTime">
+            <span id="hours-stopwatch">hh</span>
+            :
+            <span id="mins-stopwatch">mm</span>
+            :
+            <span id="seconds-stopwatch">ss</span>
+        </p>
+        <button id="start">Start stopwatch</button>
+        <button id="end">End stopwatch</button>
+        <button id="pause">Pause stopwatch</button>
     </div>
 </body>
