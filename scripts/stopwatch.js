@@ -1,9 +1,11 @@
+// STOPWATCH LOGIC VARIABLES
 let totalTimeElapsed = 0
 let timeElapsed = 0
 let paused = false
 let isStopwatchRunning = false
 let lapsNumber = 0
 
+// DOM ELEMENTS
 const stopwatchHours = document.getElementById("hours-stopwatch")
 const stopwatchMins = document.getElementById("mins-stopwatch")
 const stopwatchSeconds = document.getElementById("seconds-stopwatch")
@@ -83,7 +85,7 @@ function createLap() {
     lapsContainer.appendChild(lapElement)
 }
 
-
+// ADD EVENT LISTENERS
 startStopBtn.addEventListener("click", () => {
     if (!isStopwatchRunning) {
         startStopBtn.textContent = "Stop"
