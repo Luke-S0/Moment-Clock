@@ -9,7 +9,6 @@ function updateWorldClockDateAndTime() {
             timeZone: utcOffsetsDropdown.value
         })
     } catch (err) {
-        console.error(err)
         timeZoneTimeContainer.textContent = "Please choose a time zone."
     }
 }

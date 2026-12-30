@@ -9,9 +9,11 @@ function updateDateAndTime() {
     minsElement.textContent = String(dateNow.getMinutes()).padStart(2,"0")
     secondsElement.textContent = String(dateNow.getSeconds()).padStart(2,"0")
 
-    dateElement.textContent = dateNow.toLocaleDateString(options={
+    dateElement.textContent = dateNow.toLocaleDateString(undefined, {
         weekday: "long",
-        month: "long"
+        day: "numeric",
+        month: "long",
+        year: "numeric"
     })
 }
 
