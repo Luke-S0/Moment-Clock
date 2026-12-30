@@ -34,6 +34,7 @@ function endStopwatch() {
     clearInterval(stopwatchInterval)
     totalTimeElapsed = timeElapsed = 0
     paused = false
+    isStopwatchRunning = false
     stopwatchSeconds.textContent = 0
 }
 
