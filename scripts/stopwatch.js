@@ -69,7 +69,7 @@ function endStopwatch() {
     isStopwatchRunning = false
     // RESET BUTTONS AND ELEMENTS
     stopwatchHours.textContent = stopwatchMins.textContent = stopwatchSeconds.textContent = "00"
-    pauseResumeBtn.hidden = true
+    pauseResumeBtn.hidden = lapBtn.hidden = true
     startStopBtn.textContent = "Start"
     lapsContainer.innerHTML = ""
 }
@@ -86,7 +86,7 @@ function createLap() {
 startStopBtn.addEventListener("click", () => {
     if (!isStopwatchRunning) {
         startStopBtn.textContent = "Stop"
-        pauseResumeBtn.hidden = false
+        pauseResumeBtn.hidden = lapBtn.hidden = false
         resumeStopwatch()
     }
     else {
