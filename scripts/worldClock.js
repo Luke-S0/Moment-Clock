@@ -5,7 +5,7 @@ const timeZoneTimeContainer = document.getElementById("otherTimeZoneTimeContaine
 
 function updateDateAndTime() {
     const dateNow = new Date();
-    timeZoneTimeContainer.textContent = Date.toLocaleString("", {
+    timeZoneTimeContainer.textContent = dateNow.toLocaleString("", {
         timeZone: utcOffsetsDropdown.value
     })
 }
