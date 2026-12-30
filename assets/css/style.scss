@@ -9,10 +9,10 @@ body {
     font-family: "Nunito Sans", sans-serif;
     
 }
-.button {
-    border: 2px solid #2d3942c9;
+.button, select {
+    border: 2px solid #435462;
     border-radius: 12px;
-    background-color: #2d3942c9;
+    background-color: #2d3942;
     color: #eee;
     padding: 12px;
     display: inline-block;
@@ -21,9 +21,9 @@ body {
 }
 
 .mobile-button {
-    border: 2px solid #2d3942c9;
+    border: 2px solid #435462;
     border-radius: 12px;
-    background-color: #2d3942c9;
+    background-color: #2d3942;
     color: #eee;
     padding: 12px;
     display: inline-block;
@@ -34,9 +34,9 @@ body {
 }
 
 .menu-button {
-    border: 2px solid #3c4c58c9;
+    border: 2px solid #435462;
     border-radius: 12px;
-    background-color: #3c4c58c9;
+    background-color: #3c4c58;
     color: #eee;
     padding: 12px;
     display: inline-block;
@@ -73,10 +73,10 @@ body {
 }
 
 #dateTimeDisplay, #stopwatchDisplay, #worldClockDisplay {
-    border: 2px solid #2d3942c9;
+    border: 2px solid #435462;
     border-radius: 12px;
     padding: 12px;
-    background-color: #2d3942c9;
+    background-color: #2d3942;
     text-align: center;
     margin-top: 20px;
     margin-bottom: 20px;

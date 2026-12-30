@@ -18,10 +18,19 @@ title: Clock App
     <h2 id="world-clock">⏱️ World Clock</h2>
     <div id="worldClockDisplay">
         <select id="utcOffsets">
-            <option value="+00:00">UTC +00:00 (GMT)</option>
-            <option value="+01:00">UTC +01:00 (GMT)</option>
+            <option value="+00:00">+00:00 (Greenwich Mean Time)</option>
+            <option value="+01:00">+01:00 (British Summer Time, Central European Time, West Africa Time)</option>
+            <option value="+02:00">+02:00 (Eastern European Time, Central Africa Time)</option>
+            <option value="+03:00">+03:00 (Moscow Time, Arabia Standard Time, East Africa Time)</option>
+            <option value="+03:30">+03:30 (Iran Standard Time)</option>
+            <option value="+04:00">+04:00 (Gulf Standard Time)</option>
+            <option value="+04:30">+04:30 (Afghanistan Standard Time)</option>
+            <option value="+05:00">+05:00 (Pakistan Standard Time, West Asia Time)</option>
+            <option value="+05:30">+05:30 (India and Sri Lanka Time)</option>
+            <option value="+05:45">+05:45 (Nepal Time)</option>
+            <option value="+06:00">+06:00 (Bangladesh, Central Asia Time)</option>
         </select>
-        <button id="chooseTimeZone">Change time zone</button>
+        <button id="chooseTimeZone" class="button">Change time zone</button>
         <h3 id="otherTimeZoneTimeContainer"></h3>
     </div>
     <h2 id="stopwatch">⏱️ Stopwatch</h2>
