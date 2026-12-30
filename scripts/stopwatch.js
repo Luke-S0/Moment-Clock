@@ -4,7 +4,7 @@ let paused = false
 let isStopwatchRunning = false
 
 const stopwatchHours = document.getElementById("hours-stopwatch")
-const stopwatchMins = document.getElementById("minutes-stopwatch")
+const stopwatchMins = document.getElementById("mins-stopwatch")
 const stopwatchSeconds = document.getElementById("seconds-stopwatch")
 
 const startStopBtn = document.getElementById("start-stop")
@@ -15,8 +15,8 @@ function updateStopwatch() {
     stopwatchInterval = setInterval(() => {
         timeElapsed=Date.now() - dateAtStart + totalTimeElapsed
         let timeElapsedSeconds = Math.floor(timeElapsed / 1000)
-        let timeElapsedMinutes = timeElapsedSeconds % 60
-        let timeElapsedHours = timeElapsedMinutes % 60
+        let timeElapsedMinutes = Math.floor(timeElapsedSeconds / 60)
+        let timeElapsedHours = Math.floor(timeElapsedSeconds / 3600)
 
         timeElapsedMinutes -= (timeElapsedHours * 60)
         timeElapsedSeconds -= (timeElapsedMinutes * 60)
