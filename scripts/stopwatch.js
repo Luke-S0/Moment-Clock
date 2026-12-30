@@ -20,6 +20,7 @@ function updateStopwatch() {
 
 function pauseStopwatch() {
     totalTimeElapsed = timeElapsed
+    paused = true
     clearInterval(stopwatchInterval)
 }
 
