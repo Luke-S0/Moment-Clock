@@ -7,17 +7,18 @@ title: Clock App
     <h2 id="clock">🕒 Clock</h2>
     <div id="dateTimeDisplay">
         <p id="time">
-            <span id="hours">TURN</span>
+            <span id="hours"></span>
             :
-            <span id="mins">ON</span>
+            <span id="mins"></span>
             :
-            <span id="seconds">JS</span>
+            <span id="seconds"></span>
         </p>
-        <p id="date">If you're seeing this, you need to enable JavaScript for this website.</p>
+        <p id="date"></p>
     </div>
-    <h2 id="world-clock">⏱️ World Clock</h2>
+    <h2 id="world-clock">🌍 World Clock</h2>
     <div id="worldClockDisplay">
         <select id="utcOffsets">
+            <option value="" selected>Select a time zone</option>
             <option value="-06:00">-06:00 (Central Time, USA, Canada, Mexico)</option>
             <option value="-05:00">-05:00 (Eastern Time, USA, Canada)</option>
             <option value="-04:00">-04:00 (South America (West))</option>
@@ -25,7 +26,7 @@ title: Clock App
             <option value="-03:00">-03:00 (Argentina and Brazil Time)</option>
             <option value="-02:00">-02:00 (Mid-Atlantic Time)</option>
             <option value="-01:00">-01:00 (Azores and Cape Verde Time)</option>
-            <option value="+00:00" selected>+00:00 (Greenwich Mean Time)</option>
+            <option value="+00:00">+00:00 (Greenwich Mean Time)</option>
             <option value="+01:00">+01:00 (British Summer Time, Central European Time, West Africa Time)</option>
             <option value="+02:00">+02:00 (Eastern European Time, Central Africa Time)</option>
             <option value="+03:00">+03:00 (Moscow Time, Arabia Standard Time, East Africa Time)</option>
