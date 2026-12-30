@@ -73,7 +73,7 @@ function createLap() {
     let lapTime = formatTime(timeElapsed)
     let lapElement = document.createElement("p")
     lapElement.textContent = `Lap ${lapsNumber} - ${lapTime.hours}:${lapTime.mins}:${lapTime.secs}`
-    lapsContainer.appendChild()
+    lapsContainer.appendChild(lapElement)
 }
 
 
