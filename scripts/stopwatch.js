@@ -47,7 +47,7 @@ function endStopwatch() {
     totalTimeElapsed = timeElapsed = 0
     paused = false
     isStopwatchRunning = false
-    stopwatchHours.textContent = stopwatchMins.textContent = stopwatchSeconds.textContent = 0
+    stopwatchHours.textContent = stopwatchMins.textContent = stopwatchSeconds.textContent = "00"
     pauseResumeBtn.hidden = true
     startStopBtn.textContent = "Start"
 }
@@ -57,6 +57,7 @@ function endStopwatch() {
 startStopBtn.addEventListener("click", () => {
     if (!isStopwatchRunning) {
         startStopBtn.textContent = "Stop"
+        pauseResumeBtn.hidden = false
         resumeStopwatch()
     }
     else {
